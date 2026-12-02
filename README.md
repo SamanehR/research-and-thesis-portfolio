@@ -17,7 +17,3 @@ A quantum-resistant authentication scheme for vehicular opportunistic networks, 
 **Keywords:** IDS, Machine Learning, CAN Security, V2X, Anomaly Detection  
 **Summary:**  
 A machine-learning based intrusion detection system for CAN traffic using the X-CANIDS dataset, evaluating Random Forest and SVM for detecting spoofing, fuzzing, replay, and suspension attacks in vehicular networks.
-
-## Product security case study
-
-[Threat Analysis and Risk Assessment for a Connected Wearable](case-studies/wearable-tara/README.md) documents an anonymised prototype assessment with 16 scenarios, risk calculations, and proposed security requirements.
